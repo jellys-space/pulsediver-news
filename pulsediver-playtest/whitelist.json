@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "private-playtest",
-  "buildId": "0.2.0-overhaul-playtest",
+  "buildId": "0.3.0",
   "discordIdHashNamespace": "PulseDiverPlaytest:v1:",
   "requireOnlineCheck": true,
   "message": "Pulse Diver private playtest whitelist",
@@ -55,12 +55,6 @@
       "revoked": false
     },
     {
-      "discordUserIdHash": "77b6928ff895d011811e3573f89f27752569dcb1091a91ad9f378a4622b95ec9",
-      "testerName": "Kemettalk",
-      "testerId": "PD-TEST-009",
-      "revoked": false
-    },
-    {
       "discordUserIdHash": "a0a1abc9f92e936c4a5036e20cdc5854b13ce6f574a458dbc70cfa5eb2bd3989",
       "testerName": "Bea",
       "testerId": "PD-TEST-010",
@@ -70,18 +64,6 @@
       "discordUserIdHash": "b95de1ae80922fc43bce4d0da4ebcb78436f730ad7f953189bc02dfba43a46f9",
       "testerName": "Sharsame",
       "testerId": "PD-TEST-011",
-      "revoked": false
-    },
-    {
-      "discordUserIdHash": "f43597f10d9b82967d95098bd2c60ebcfc4958a36d5efbe68f5ab3fcbcb59c67",
-      "testerName": "Luna",
-      "testerId": "PD-TEST-012",
-      "revoked": false
-    },
-    {
-      "discordUserIdHash": "485be93b1aecec4fedf0343a52f05db290f732faa9531ad231ad9d02df03845a",
-      "testerName": "MystNAD",
-      "testerId": "PD-TEST-013",
       "revoked": false
     },
     {
@@ -172,6 +154,42 @@
       "discordUserIdHash": "5eb1c859cbcb8c7c2b3964ada14f1fb0ed7eb366d8e800eca0f8f3324d435297",
       "testerName": "Autumn",
       "testerId": "PD-TEST-030",
+      "revoked": false
+    },
+    {
+      "discordUserIdHash": "8ccd32644d3659d1eb4a61bcd7b291d459987f9999449d5b3ff4fc2a8c6fc172",
+      "testerName": "Kitty",
+      "testerId": "PD-TEST-031",
+      "revoked": false
+    },
+    {
+      "discordUserIdHash": "8561c4c07441083634c55ba4d7f19eb795779a5f65223be9ced1407e34a6d708",
+      "testerName": "Puddle",
+      "testerId": "PD-TEST-032",
+      "revoked": false
+    },
+    {
+      "discordUserIdHash": "011618c27edfc4b347a86e698e9441c2008fd6acb69dbd33f5b1b76752b6b666",
+      "testerName": "Gia",
+      "testerId": "PD-TEST-033",
+      "revoked": false
+    },
+    {
+      "discordUserIdHash": "d91dcf3276da9993331b37738d2de9cd42f7b5aa03fb599592e0c54f0b4d0d97",
+      "testerName": "Ley",
+      "testerId": "PD-TEST-034",
+      "revoked": false
+    },
+    {
+      "discordUserIdHash": "3d84c174b588e33c887a6335e74464a64c9810b90fb5221c0bbea9ffba2803d0",
+      "testerName": "Maddy",
+      "testerId": "PD-TEST-035",
+      "revoked": false
+    },
+    {
+      "discordUserIdHash": "d35efce99b75e06c75175082733105b0f9ec501a10fee8f289125051b314ef19",
+      "testerName": "Hina",
+      "testerId": "PD-TEST-036",
       "revoked": false
     }
   ],
