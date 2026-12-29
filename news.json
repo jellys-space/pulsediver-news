@@ -1,8 +1,8 @@
 {
-  "id": "2026-09-19-overhaul-build",
+  "id": "2026-12-29-refreshing-design-build",
   "enabled": true,
-  "title": "Pulse Diver 0.2.0 Overhaul Build",
-  "body": "Hey Divers! We have changed a lot since your last playtest build. We've implemented many of your suggested features and bug fixes. We've overhauled the graphics and note generation. As always, do not share your copy of Pulse Diver with other people. Report bugs in the Discord. Happy diving~",
+  "title": "Pulse Diver 0.3.0 Refreshing Design Build",
+  "body": "Hey Divers! This build overhauls a LOT on the visual front. We have a brand new Title Screen & Song Picker, and we've adjusted the procedurally generated notes on songs, making the overall sync feel more in-tune with your music. We've also polished the level design. As always, do not share your copy of Pulse Diver with other people. Report bugs in the Discord, which you can join by clicking the Discord logo at the top left. Happy Diving~",
   "buttonText": "Dismiss",
-  "updatedUtc": "2026-09-19T16:07:00Z"
+  "updatedUtc": "2026-12-29T19:58:02Z"
 }
